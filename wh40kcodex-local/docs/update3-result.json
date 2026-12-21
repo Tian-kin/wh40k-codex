@@ -1,0 +1,139 @@
+{
+  "ok": true,
+  "checks": {
+    "boot": {
+      "server": true,
+      "embedded": false,
+      "mobile": false,
+      "live": true,
+      "rev": 19,
+      "tagsUnits": 59,
+      "tagsTactics": 59,
+      "share": true,
+      "api": true,
+      "kw": true,
+      "router": true
+    },
+    "overview": {
+      "refresh": true,
+      "admin": true,
+      "adminHref": "#/admin"
+    },
+    "admin": {
+      "shown": true,
+      "mode": "server",
+      "tip": "本地服务模式：修改写进 data/store.json，并通过 SSE 实时推送到所有在线页面（自动刷新）。",
+      "loginHidden": false
+    },
+    "tags": {
+      "total": 118,
+      "unique": 118,
+      "bad": 0,
+      "two": 118,
+      "three": 0,
+      "sample": [
+        "88",
+        "CD",
+        "7B",
+        "7C",
+        "A6",
+        "BB",
+        "26",
+        "3C"
+      ]
+    },
+    "roundtrip": {
+      "codeLen": 206,
+      "tokens": 69,
+      "allHex": true,
+      "roundtrip": true,
+      "upg": "w1",
+      "sample": "48 53 43 31 14 E5 88 86 E4 BA AB E6 B5 8B E8 AF 95 C2 B7 E5 "
+    },
+    "shareUI": {
+      "buttons": [
+        "添加单位",
+        "重命名",
+        "导出",
+        "分享军表",
+        "打开分享的军表",
+        "删除"
+      ]
+    },
+    "shareSheet": {
+      "code": "48 53 43 31 12 E8 AF BA E5 A8 83 E9 9A 90 E7 A7 98 E8 A1 8C E5 8A A8 01 02 18 07 88 01 03 00 7C 01 01 00 7B 01 02 00 A6 01 01 00 26 01 01 00 3C 01 01 00 50 01 01 00 04 84 01 95 01 76 01 48 01 EC 06",
+      "msg": "代码包含单位、战术卡、规模与已选强化。"
+    },
+    "uiDecode": {
+      "before": 1,
+      "after": 2,
+      "msg": "",
+      "sheetOpen": false
+    },
+    "kwClick": {
+      "key": "非致命伤害",
+      "popVisible": true,
+      "popText": "非致命伤害NON-LETHAL DAMAGE (X)\n      单位承受 X 点伤害。将此数值实际加到单位的伤害标记上"
+    },
+    "kwify": {
+      "kwify": "function",
+      "findAlias1": "远射程",
+      "findAlias2": "专家",
+      "findSpecial": "穿透"
+    },
+    "adminDirect": {
+      "shown": true,
+      "mode": "server",
+      "tableRows": 57
+    },
+    "extension": {
+      "exists": true,
+      "shown": true,
+      "rendered": "rendered:",
+      "text": "扩展视图已渲染",
+      "feature": true,
+      "dataHooks": "function"
+    },
+    "refresh": {
+      "stillSame": true,
+      "disabled": false,
+      "label": "刷新数据",
+      "toast": true
+    },
+    "console": [],
+    "netFails": [],
+    "fileMode": {
+      "protocol": "file:",
+      "server": false,
+      "embedded": true,
+      "localOnly": true,
+      "live": false,
+      "refreshBtn": true,
+      "adminLink": true,
+      "tagsUnits": 59,
+      "tagsTactics": 59,
+      "dataExtra": []
+    },
+    "fileAdmin": {
+      "shown": true,
+      "mode": "local",
+      "tip": "离线模式：修改只存在这台设备的浏览器里；换设备请用「导出 JSON」搬过去。",
+      "loginHidden": true
+    },
+    "fileNet": [],
+    "fileConsole": [],
+    "mobile": {
+      "server": true,
+      "mobile": true,
+      "embedded": false,
+      "live": false,
+      "refreshBtn": true,
+      "hint": "在线数据 · 手动刷新"
+    },
+    "mobileRequests": [
+      "http://127.0.0.1:8765/api/data",
+      "http://127.0.0.1:8765/api/info"
+    ]
+  },
+  "errors": []
+}

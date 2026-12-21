@@ -1,0 +1,21 @@
+{
+  "cards": 7,
+  "tried": [
+    {
+      "card": "marine",
+      "chips": 7,
+      "text": "\n      \n        ✕\n        陆战队员"
+    }
+  ],
+  "kwify": "function",
+  "chip": {
+    "key": "非致命伤害",
+    "isKwKey": true,
+    "popVisible": true,
+    "popText": "非致命伤害NON-LETHAL DAMAGE (X)\n      单位承受 X 点伤害。将此数值实际加到单位的伤害标记上。即使总伤害超过一个模型的生命值，也不移"
+  },
+  "popText": "",
+  "popVisible": false,
+  "err": "",
+  "errors": []
+}

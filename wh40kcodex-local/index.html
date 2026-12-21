@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f2ec">
+<title>集结部队 · 离线资料库</title>
+<link rel="icon" href="icons/icon192.png">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<script>
+/* 出错时把信息显示在页面顶部，方便离线环境排查 */
+window.addEventListener("error", function (e) {
+  try {
+    var d = document.createElement("div");
+    d.style.cssText = "position:fixed;left:0;right:0;top:0;z-index:99999;background:#a01;color:#fff;font:12px/1.5 monospace;padding:8px 12px;white-space:pre-wrap";
+    d.textContent = "脚本错误：" + e.message + " 来源：" + (e.filename || "") + ":" + e.lineno;
+    document.body.appendChild(d);
+  } catch (err) {}
+});
+</script>
+
+<div class="topnav">
+  <a class="brand" href="#/home"><span class="mark">SC</span><b>集结部队</b></a>
+  <nav class="navlinks">
+    <a href="#/home" data-view="home">总览</a>
+    <a href="#/cards" data-view="cards">单位数据</a>
+    <a href="#/builder" data-view="builder">军队写表器</a>
+    <a href="#/rules" data-view="rules">核心规则</a>
+    <a href="#/armies" data-view="armies">我的军表</a>
+  </nav>
+  <div class="nav-spacer"></div>
+  <span class="nav-tag" id="navStat">118 张卡牌 · 离线可用</span>
+</div>
+
+<section class="view" data-view="home" hidden></section>
+<section class="view" data-view="cards" hidden></section>
+<section class="view" data-view="builder" hidden></section>
+<section class="view" data-view="rules" hidden></section>
+<section class="view" data-view="admin" hidden></section>
+<section class="view" data-view="armies" hidden></section>
+
+<div class="scrim" id="scrim"></div>
+
+<footer class="footer">
+  <div class="f-brand">集结部队 <span>非官方中文资料库</span></div>
+  <div class="f-links">单位数据 · 军队写表器 · 核心规则 · <a href="#/admin" data-view="admin">数据管理</a></div>
+</footer>
+<p class="credit">作者 by 天烬 · 联系 QQ 616883916</p>
+
+<button class="toTop" title="回到顶部">↑</button>
+
+<script src="assets/js/data/cards.js"></script>
+<script src="assets/js/data/presets.js"></script>
+<script src="assets/js/data/keywords.js"></script>
+<script src="assets/js/data/voices.js"></script>
+<script src="assets/js/data/tags.js"></script>
+<script src="assets/js/boot.js"></script>
+<script src="assets/js/loader.js"></script>
+</body>
+</html>

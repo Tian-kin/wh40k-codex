@@ -1,0 +1,263 @@
+{
+  "syncBoot": {
+    "serverMode": true,
+    "localOnly": false,
+    "serverRev": 16,
+    "navStat": "在线同步 · rev 16",
+    "counts": {
+      "units": 59,
+      "tactics": 59
+    },
+    "rev": 16
+  },
+  "livePatchStatus": 200,
+  "liveUpdate": {
+    "zh": "陆战队员·实时",
+    "serverRev": 17,
+    "navStat": "在线同步 · rev 17"
+  },
+  "liveResetRev": 18,
+  "builderBefore": {
+    "rail": {
+      "x": 1003,
+      "y": 194,
+      "w": 330,
+      "h": 467
+    },
+    "side": {
+      "x": 1003,
+      "w": 330
+    },
+    "viewport": 1440,
+    "header": "当前军表 诺娃隐秘行动 · 1820矿/145气 ▾",
+    "rows": [
+      {
+        "text": "陆战队员×3 510矿",
+        "h": 28
+      },
+      {
+        "text": "特种作战劫掠者（劫掠者）×1 230矿",
+        "h": 28
+      },
+      {
+        "text": "劫掠者×2 320矿",
+        "h": 28
+      },
+      {
+        "text": "火蝠×1 160矿",
+        "h": 28
+      },
+      {
+        "text": "攻城坦克×1 220矿",
+        "h": 28
+      },
+      {
+        "text": "医疗兵×1 120矿",
+        "h": 28
+      },
+      {
+        "text": "诺娃突击模式×1 260矿",
+        "h": 27
+      },
+      {
+        "text": "诺娃隐秘行动阵营 0矿",
+        "h": 28
+      },
+      {
+        "text": "兵营（反应堆） 0矿35气",
+        "h": 28
+      },
+      {
+        "text": "学院 0矿40气",
+        "h": 28
+      },
+      {
+        "text": "军械库 0矿30气",
+        "h": 28
+      },
+      {
+        "text": "补给站 0矿40气",
+        "h": 27
+      }
+    ],
+    "selUnits": [
+      "陆战队员 核心 小队 6 模型 · 补给 1 · 核心 +1 升级 （6 项可选） ▾ 小队 大队 − 3 + 510 矿 移除",
+      "特种作战劫掠者（劫掠者） 核心 小队 2 模型 · 补给 1 · 核心 +1 小队 − 1 + 230 矿 移除",
+      "劫掠者 核心 小队 2 模型 · 补给 1 · 核心 +1 升级 （3 项可选） ▾ 小队 大队 − 2 + 320 矿 移除",
+      "火蝠 核心 小队 4 模型 · 补给 1 · 核心 +1 升级 （2 项可选） ▾ 小队 大队 − 1 + 160 矿 移除",
+      "攻城坦克 精英 小队 1 模型 · 补给 2 · 精英 +2 升级 （4 项可选） ▾ 小队 − 1 + 220 矿 移除",
+      "医疗兵 支援 小队 3 模型 · 补给 1 · 支援 +1 升级 （3 项可选） ▾ 小队 − 1 + 120 矿 移除",
+      "诺娃突击模式 英雄 小队 1 模型 · 补给 1 · 英雄 +1 小队 − 1 + 260 矿 移除"
+    ],
+    "activeView": [
+      "builder"
+    ]
+  },
+  "upgOpen": {
+    "open": true,
+    "listH": 202,
+    "rows": [
+      {
+        "h": 32,
+        "text": "AGG-12 （替换 C-14 Rifle） 射程：12 目标：地面 射速：2 命中：3+ 伤害：1 克制：装甲 (D3) +10"
+      },
+      {
+        "h": 32,
+        "text": "火箭发射器 射程：12 目标：地面 射速：4 命中：3+ 伤害：1 克制：- +40"
+      },
+      {
+        "h": 32,
+        "text": "刺刀 （替换 Strike） 射程：E 目标：地面 射速：2 命中：5+ 伤害：1 克制：- +20"
+      },
+      {
+        "h": 32,
+        "text": "战斗护盾 该单位始终有资格对瞄准它的任何近战攻击以及敌方特殊能力造成的任何伤害进行闪避检定。 +20"
+      },
+      {
+        "h": 32,
+        "text": "弹丸枪 当该单位使用 C-14 步枪进行远程攻击且目标处于该单位 8 寸内时，该武器获得反闪避(1)。 +10"
+      },
+      {
+        "h": 32,
+        "text": "破片手雷 当该单位使用 C-14 步枪进行远程攻击且目标处于该单位 8 寸内时，该武器的 S 骰被替换为 D6。 +10"
+      }
+    ]
+  },
+  "afterUpg": {
+    "selectedUpg": "AGG-12 （替换 C-14 Rifle）",
+    "chips": [
+      "AGG-12 +10 矿"
+    ],
+    "toggle": "升级 （已选 1，+10 矿） ▴",
+    "unitCost": "540 矿",
+    "railFirst": "陆战队员×3 540矿 AGG-12 +10",
+    "railHeader": "当前军表 诺娃隐秘行动 · 1850矿/145气 ▾",
+    "total": "矿 1850/2000 气 145/200",
+    "budget": "1850 / 2000 | 145 / 200"
+  },
+  "cardSheet": {
+    "open": true,
+    "mediaInBody": true,
+    "mediaBeforeTop": 171,
+    "mediaAfterTop": -49,
+    "moved": 220,
+    "bodyScrollable": true,
+    "bodyScrollTop": 220,
+    "bodyTop": 165,
+    "sheetH": 920,
+    "viewportH": 1000
+  },
+  "afterCloseCards": {
+    "hash": "#/cards",
+    "overlayOpen": false,
+    "view": [
+      "cards"
+    ]
+  },
+  "histStep1": {
+    "hash": "#/armies",
+    "view": [
+      "armies"
+    ]
+  },
+  "histStep2": {
+    "hash": "#/armies",
+    "view": [
+      "armies"
+    ],
+    "detail": "诺娃隐秘行动\n人族 · 标准 · 阵营卡：诺娃隐秘行动\n矿物\n1820\n/ 2000\n瓦斯\n145\n/ 200\n补给 11\n核心 7/7\n精英 2/3\n支援 1"
+  },
+  "sheetInArmies": {
+    "hash": "#/armies",
+    "open": true,
+    "sheetClass": "sheet paper"
+  },
+  "afterSheetClose": {
+    "hash": "#/armies",
+    "open": false,
+    "view": [
+      "armies"
+    ]
+  },
+  "backWithSheetOpen": {
+    "before": {
+      "hash": "#/armies",
+      "open": true
+    },
+    "after": {
+      "hash": "#/armies",
+      "open": false,
+      "view": [
+        "armies"
+      ]
+    }
+  },
+  "backAgain": {
+    "hash": "#/home",
+    "open": false,
+    "view": [
+      "home"
+    ]
+  },
+  "mobileBuilderCollapsed": {
+    "collapsed": true,
+    "x": 348,
+    "y": 70,
+    "w": 32,
+    "h": 66,
+    "headH": 64,
+    "headText": "军表 ▸",
+    "miniDisplay": "block",
+    "titleDisplay": "none",
+    "viewportW": 390,
+    "overflowX": 0
+  },
+  "mobileBuilderExpanded": {
+    "collapsed": false,
+    "x": 80,
+    "y": 70,
+    "w": 300,
+    "h": 465,
+    "bodyH": 426,
+    "rowH": [
+      28,
+      28,
+      28
+    ],
+    "rowText": [
+      "陆战队员×3 510矿",
+      "特种作战劫掠者（劫掠者）×1 230矿"
+    ],
+    "header": "当前军表 诺娃隐秘行动 · 1820矿/145气 ▾"
+  },
+  "mobileSheet": {
+    "sheet": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 844
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "mediaInBody": true,
+    "mediaMoved": 260,
+    "bodyScrollable": true,
+    "footBottom": 844,
+    "footPosition": "static",
+    "overlayPad": "0px",
+    "overflowX": 0
+  },
+  "mobileBack": {
+    "hash": "#/cards",
+    "open": false,
+    "view": [
+      "cards"
+    ],
+    "hashBefore": "#/cards"
+  },
+  "consoleErrors": [],
+  "netFails": [],
+  "ok": true
+}

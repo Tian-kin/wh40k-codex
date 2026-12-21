@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-12-19T07:42:09.609Z",
+  "sourceUrl": "https://wh40kcodex.top/cards",
+  "counts": {
+    "site": {
+      "units": 59,
+      "tactics": 59
+    },
+    "offline": {
+      "units": 59,
+      "tactics": 59
+    }
+  },
+  "comparedFields": 8669,
+  "rawMismatchCount": 401,
+  "rawByField": {
+    "abilities[].linkedTo": 314,
+    "abilities[].activation_zh": 71,
+    "weapons[].linkedTo": 16
+  },
+  "normalizedCount": 401,
+  "normalizedByField": {
+    "abilities[].linkedTo": 314,
+    "abilities[].activation_zh": 71,
+    "weapons[].linkedTo": 16
+  },
+  "normalizedExamples": [
+    {
+      "ctx": "unit marine",
+      "field": "abilities[0].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    },
+    {
+      "ctx": "unit marine",
+      "field": "abilities[1].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    },
+    {
+      "ctx": "unit marine",
+      "field": "abilities[2].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    },
+    {
+      "ctx": "unit marine",
+      "field": "abilities[3].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    },
+    {
+      "ctx": "unit raynor_s_raider__marine_",
+      "field": "abilities[0].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    },
+    {
+      "ctx": "unit raynor_s_raider__marine_",
+      "field": "abilities[1].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    },
+    {
+      "ctx": "unit raynor_s_raider__marine_",
+      "field": "abilities[2].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    },
+    {
+      "ctx": "unit raynor_s_raider__marine_",
+      "field": "abilities[3].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    },
+    {
+      "ctx": "unit raynor_s_raider__marine_",
+      "field": "abilities[4].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    },
+    {
+      "ctx": "unit marauder",
+      "field": "abilities[0].linkedTo",
+      "site": "",
+      "offline": "-",
+      "reason": "linkedTo: \"\" 等价 \"-\""
+    }
+  ],
+  "realMismatchCount": 0,
+  "mismatches": [],
+  "missing": {
+    "siteMissing": [],
+    "offlineMissing": []
+  },
+  "notComparedNote": [
+    "unit/tactic.ord：站点全局排序，离线按种族分组存储，顺序不同，非内容差异（离线分组渲染）",
+    "unit/tactic.CardType：由容器与 isFactionCard/faction 推导（单位卡/战术卡/阵营卡）",
+    "weapon.keyword_zh / Target_zh / Surge_zh：离线只存英文并带中文关键词/特性字典，界面按字典即时翻译"
+  ]
+}

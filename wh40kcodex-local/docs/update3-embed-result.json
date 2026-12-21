@@ -1,0 +1,39 @@
+{
+  "boot": {
+    "server": false,
+    "embedded": true,
+    "localOnly": true,
+    "live": false,
+    "tags": 118
+  },
+  "adminClick": {
+    "hash": "#/admin",
+    "shown": true,
+    "mode": "离线模式：修改只存在这台设备的浏览器里；换设备请用「导出 JSON」搬过去。",
+    "dashHidden": false,
+    "loginHidden": true
+  },
+  "adminRows": 59,
+  "adminCounts": {
+    "nUnit": "59",
+    "nTac": "59",
+    "rev": "离线数据 rev 0 · 更新于 2026/12/19 17:19:43"
+  },
+  "adminRowsTactic": 59,
+  "share": {
+    "codeLen": 197,
+    "name": "诺娃隐秘行动",
+    "unitIds": 7,
+    "tags": 66
+  },
+  "refresh": {
+    "mark": null,
+    "hint": "已重新加载本地数据",
+    "hash": "#/home",
+    "toast": "已重新加载本地数据",
+    "homeShown": true
+  },
+  "navCount": 1,
+  "requests": [],
+  "consoleErrors": 0
+}

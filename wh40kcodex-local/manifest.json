@@ -1,0 +1,44 @@
+{
+  "id": "wh40kcodex-local",
+  "name": "集结部队",
+  "version": {
+    "name": "1.0.0",
+    "code": "1"
+  },
+  "description": "星际争霸 TMG 离线资料库（由集结部队 APK 解包还原，数据来源 wh40kcodex.top）",
+  "launch_path": "index.html",
+  "permissions": {},
+  "screenOrientation": [
+    "portrait-primary",
+    "portrait-secondary",
+    "landscape-primary",
+    "landscape-secondary"
+  ],
+  "plus": {
+    "splashscreen": {
+      "autoclose": true,
+      "waiting": true
+    },
+    "distribute": {
+      "icons": {
+        "android": {
+          "hdpi": "icons/icon72.png",
+          "xhdpi": "icons/icon96.png",
+          "xxhdpi": "icons/icon144.png",
+          "xxxhdpi": "icons/icon192.png"
+        }
+      },
+      "orientation": [
+        "portrait-primary",
+        "portrait-secondary",
+        "landscape-primary",
+        "landscape-secondary"
+      ],
+      "google": {
+        "minSdkVersion": 21,
+        "targetSdkVersion": 34,
+        "permissions": []
+      }
+    }
+  }
+}

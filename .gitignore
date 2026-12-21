@@ -1,0 +1,15 @@
+# 本地运行配置与运行期数据
+wh40kcodex-local/config.json
+wh40kcodex-local/data/store.json
+wh40kcodex-local/__pycache__/
+wh40kcodex-local/*.pyc
+
+# Android 构建产物（assets/site 由 wh40kcodex-local 同步而来）
+android/assets/site/
+android/build/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+

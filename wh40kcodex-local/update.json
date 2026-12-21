@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "app": {
+    "version": "1.3.0"
+  },
+  "modules": [
+    {
+      "id": "core",
+      "version": "1.3.0",
+      "file": "modules/core/core.js",
+      "sha256": "81583808fd98e001a36e0e3c6e171c1272e654a4db9dd25233c1367664783980",
+      "note": ""
+    },
+    {
+      "id": "army",
+      "version": "1.3.0",
+      "file": "modules/army/army.js",
+      "sha256": "0b0e62d215ba7c9c17e15df6ada099766dd11d0b98ca2e2aef13b2c8f84574ba",
+      "note": ""
+    },
+    {
+      "id": "share",
+      "version": "1.3.0",
+      "file": "modules/share/share.js",
+      "sha256": "6cb525ba8f312e5818dc80703b88e98d0824bfb94256a9ea90caf6eac980dd1d",
+      "note": ""
+    },
+    {
+      "id": "rail",
+      "version": "1.3.0",
+      "file": "modules/rail/rail.js",
+      "sha256": "56a9321fc7a794ad4c2f29f9b4be0de442f1b06fc0c8c379520bfe0e6926adb9",
+      "note": ""
+    },
+    {
+      "id": "home",
+      "version": "1.3.0",
+      "file": "modules/home/home.js",
+      "sha256": "c85a63fead2934f921e854ae49b0b141b3863dd835765b4aef2b5c2c5428ce0f",
+      "note": ""
+    },
+    {
+      "id": "cards",
+      "version": "1.3.0",
+      "file": "modules/cards/cards.js",
+      "sha256": "74852dd9e162bdad63793470327d6b9cbc719cb8e78cb93292ba0c1377c54f8a",
+      "note": ""
+    },
+    {
+      "id": "builder",
+      "version": "1.3.0",
+      "file": "modules/builder/builder.js",
+      "sha256": "5a5ce1aad001c16a2e9afffc174b5b3432d26f8f7f8c4ab1fdb488f26138bf4f",
+      "note": ""
+    },
+    {
+      "id": "rules",
+      "version": "1.3.0",
+      "file": "modules/rules/rules.js",
+      "sha256": "14fea885783230ab29b2c93eec3289d8f7aee46dfb45025cb8186cfd3d645fbd",
+      "note": ""
+    },
+    {
+      "id": "admin",
+      "version": "1.3.0",
+      "file": "modules/admin/admin.js",
+      "sha256": "19305e28a1a33ed20b567ff8499a5981e615d37ad20c5dd76723ee83628a9706",
+      "note": ""
+    },
+    {
+      "id": "armies",
+      "version": "1.3.0",
+      "file": "modules/armies/armies.js",
+      "sha256": "6cbc24eceb42855020d88b970e2bd55373faccd4e1c17b377b38d27576b49814",
+      "note": ""
+    },
+    {
+      "id": "egg",
+      "version": "1.3.0",
+      "file": "modules/egg/egg.js",
+      "sha256": "84aba1011e8dca9a6a824384157295e795a96c281e6a817b2630b02c32e6f0c9",
+      "note": ""
+    },
+    {
+      "id": "update",
+      "version": "1.3.0",
+      "file": "modules/update/update.js",
+      "sha256": "6510a944ec6800f229711b28e0daab17e552880745f3d7f44ae9820f6aa7ea07",
+      "note": ""
+    },
+    {
+      "id": "router",
+      "version": "1.3.0",
+      "file": "modules/router/router.js",
+      "sha256": "4b144611e2ea549a5a1ed00a320e490a9b3ae70021c175641b5ffba4515de4b1",
+      "note": ""
+    },
+    {
+      "id": "live-sync",
+      "version": "1.3.0",
+      "file": "modules/live-sync/live-sync.js",
+      "sha256": "8254e09483117688de97446ee63f29f87c3f028b1c80fb6df78d39a227be99db",
+      "note": ""
+    }
+  ],
+  "apk": {
+    "version": "1.3.0",
+    "url": "https://github.com/Tian-kin/wh40k-codex/releases/download/v1.3.0/wh40k-codex-v1.3.0.apk",
+    "size": 7113345,
+    "notes": "集结部队 v1.3.0 已签名安装包（模块化站点）"
+  },
+  "updatedAt": "2026-12-21T02:40:00.000Z"
+}
