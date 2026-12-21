@@ -50,6 +50,12 @@ start.bat
 https://raw.githubusercontent.com/Tian-kin/wh40k-codex/main/wh40kcodex-local/
 ```
 
+如果本机访问 `raw.githubusercontent.com` 失败（国内网络常见），改用 jsDelivr 镜像目录：
+
+```text
+https://cdn.jsdelivr.net/gh/Tian-kin/wh40k-codex@main/wh40kcodex-local/
+```
+
 `update.json` 中的 `apk.url` 指向本仓库 Releases 里的已签名安装包。
 
 ## Android 安装包
@@ -61,4 +67,3 @@ https://raw.githubusercontent.com/Tian-kin/wh40k-codex/main/wh40kcodex-local/
 ## 数据来源与合规
 
 卡牌与规则数据整理自 [wh40kcodex.top](https://wh40kcodex.top/cards)。本项目是非官方中文资料库，数据比对结果见 [`wh40kcodex-local/docs/compare-report.md`](wh40kcodex-local/docs/compare-report.md)。如相关权利人要求下架，请提交 Issue。
-

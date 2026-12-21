@@ -10,6 +10,8 @@
 - 已签名安装包见 Releases：<https://github.com/Tian-kin/wh40k-codex/releases>
 - 「检查版本」的 GitHub Raw 更新源目录（留末尾 `/`）：
   `https://raw.githubusercontent.com/Tian-kin/wh40k-codex/main/wh40kcodex-local/`
+- 若本机无法解析/访问 `raw.githubusercontent.com`，可用 jsDelivr 镜像目录：
+  `https://cdn.jsdelivr.net/gh/Tian-kin/wh40k-codex@main/wh40kcodex-local/`
 
 ## 快速启动
 
